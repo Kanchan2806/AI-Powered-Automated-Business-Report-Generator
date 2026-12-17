@@ -1,0 +1,15 @@
+
+streamlit
+pandas
+matplotlib
+plotly
+openpyxl
+python-dotenv
+ollama
+langchain
+langchain-community
+langchain-ollama
+langchain-text-splitters
+pypdf
+sentence-transformers
+faiss-cpu
